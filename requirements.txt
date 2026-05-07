@@ -1,0 +1,3 @@
+pywin32>=305
+keyboard
+pynput>=1.7.6
